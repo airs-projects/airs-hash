@@ -1,0 +1,14 @@
+[package]
+name = "airs-hash"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "airs-cksum"
+path = "src/main.rs"
+
+[dependencies]
+base64 = "0.22"
+blake3 = "1"
+sha2 = "0.10"
+xxhash-rust = { version = "0.8", features = ["xxh3", "xxh64"] }
