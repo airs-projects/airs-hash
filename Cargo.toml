@@ -8,7 +8,7 @@ name = "airs-cksum"
 path = "src/main.rs"
 
 [dependencies]
-base64 = "0.22"
+base64 = "0.23"
 blake3 = "1"
-sha2 = "0.10"
+sha2 = "0.11"
 xxhash-rust = { version = "0.8", features = ["xxh3", "xxh64"] }
